@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">哪些决定需要你来做？</title><desc id="desc">用户决定范围、成本、团队、验收及公开发布等事项。只暂停受影响的部分，其他工作继续。</desc>
+<defs>
+<linearGradient id="br" gradientUnits="userSpaceOnUse" x1="80" x2="1120"><stop stop-color="#62e5ff"/><stop offset=".53" stop-color="#789bff"/><stop offset="1" stop-color="#b39aff"/></linearGradient>
+<linearGradient id="en" x1="0" x2=".7" y1="0" y2="1"><stop stop-color="#16345b"/><stop offset="1" stop-color="#0b122a"/></linearGradient>
+<linearGradient id="bl" x1="0" x2=".7" y1="0" y2="1"><stop stop-color="#221e4b"/><stop offset="1" stop-color="#0d1229"/></linearGradient>
+<radialGradient id="a62e5ff"><stop stop-color="#62e5ff"/><stop offset=".43" stop-color="#62e5ff" stop-opacity=".23"/><stop offset="1" stop-color="#62e5ff" stop-opacity="0"/></radialGradient>
+<radialGradient id="ab39aff"><stop stop-color="#b39aff"/><stop offset=".43" stop-color="#b39aff" stop-opacity=".23"/><stop offset="1" stop-color="#b39aff" stop-opacity="0"/></radialGradient>
+<radialGradient id="a61f3ca"><stop stop-color="#61f3ca"/><stop offset=".43" stop-color="#61f3ca" stop-opacity=".23"/><stop offset="1" stop-color="#61f3ca" stop-opacity="0"/></radialGradient>
+<radialGradient id="affc783"><stop stop-color="#ffc783"/><stop offset=".43" stop-color="#ffc783" stop-opacity=".23"/><stop offset="1" stop-color="#ffc783" stop-opacity="0"/></radialGradient>
+<pattern width="24" height="24" patternUnits="userSpaceOnUse" id="grid"><circle cx="12" cy="12" r="1" fill="#748ec8" opacity=".17"/></pattern>
+</defs>
+<rect width="1200" height="760" rx="24" fill="#070b19"/>
+<rect x="1" y="1" width="1198" height="758" rx="23" fill="url(#grid)" stroke="#253453" stroke-width="2"/>
+<circle cx="310" cy="319.2" r="306" fill="url(#a62e5ff)" opacity="0.052"/>
+<circle cx="875" cy="456" r="318" fill="url(#ab39aff)" opacity="0.084"/>
+<text x="58" y="77" text-anchor="start" font-size="40" font-weight="700" fill="#f3f7ff">哪些决定需要你来做？</text>
+<text x="60" y="124" text-anchor="start" font-size="25" font-weight="500" fill="#bbcae5">总调度列出事实、不确定项和选项的影响，等你明确决定后再执行。</text>
+<text x="1140" y="66" text-anchor="end" font-size="20" font-weight="600" fill="#62e5ff" font-family="SFMono-Regular,Menlo,Consolas,monospace" letter-spacing="1.8">G / 05</text>
+<text x="1140" y="102" text-anchor="end" font-size="17" font-weight="600" fill="#849bbb" font-family="SFMono-Regular,Menlo,Consolas,monospace" letter-spacing="1.8">HUMAN OVERSIGHT</text>
+<path d="M60 160H1140" fill="none" stroke="#385076" stroke-opacity="0.85" stroke-width="1.4"/>
+<path d="M60 160H122" fill="none" stroke="#62e5ff" stroke-opacity="1" stroke-width="3"/>
+<path d="M1102 164l5-8" fill="none" stroke="#849bbb" stroke-opacity="0.65" stroke-width="1.3"/>
+<path d="M1111 164l5-8" fill="none" stroke="#849bbb" stroke-opacity="0.65" stroke-width="1.3"/>
+<path d="M1120 164l5-8" fill="none" stroke="#849bbb" stroke-opacity="0.65" stroke-width="1.3"/>
+<path d="M1129 164l5-8" fill="none" stroke="#849bbb" stroke-opacity="0.65" stroke-width="1.3"/>
+<path d="M1138 164l5-8" fill="none" stroke="#849bbb" stroke-opacity="0.65" stroke-width="1.3"/>
+<circle cx="169" cy="337" r="166.4" fill="url(#a62e5ff)" opacity="0.26"/>
+<ellipse cx="169" cy="337" rx="70" ry="70" stroke="#62e5ff" stroke-width="1.2" stroke-opacity="0.22" fill="none" transform="rotate(0 169 337)"/>
+<ellipse cx="169" cy="337" rx="64" ry="64" stroke="#62e5ff" stroke-width="1.8" stroke-opacity="0.86" fill="url(#en)" transform="rotate(0 169 337)"/>
+<path d="M112.68 294.76a70.4 70.4 0 0 1 56.32 -28.16" fill="none" stroke="#62e5ff" stroke-opacity="1" stroke-width="2.7"/>
+<circle cx="169" cy="266.6" r="19.599999999999998" fill="url(#a62e5ff)" opacity="0.44"/>
+<ellipse cx="169" cy="266.6" rx="2.8" ry="2.8" stroke="#62e5ff" stroke-width="1" stroke-opacity="1" fill="#f3f7ff" transform="rotate(0 169 266.6)"/>
+<g transform="translate(169 337) scale(1.391304347826087)">
+<path d="M-10-12A10 10 0 1 0 10-12A10 10 0 1 0-10-12M-18 21V15Q-18 2 0 2T18 15V21Z" fill="none" stroke="#62e5ff" stroke-opacity="1" stroke-width="3.2"/>
+</g>
+<text x="169" y="462" text-anchor="middle" font-size="32" font-weight="700" fill="#f3f7ff">用户</text>
+<path d="M244 337C289 337 273 232 320 232" fill="none" stroke="#62e5ff" stroke-opacity="0.76" stroke-width="2"/>
+<circle cx="320" cy="232" r="28" fill="url(#a62e5ff)" opacity="0.44"/>
+<ellipse cx="320" cy="232" rx="4" ry="4" stroke="#62e5ff" stroke-width="1" stroke-opacity="1" fill="#f3f7ff" transform="rotate(0 320 232)"/>
+<text x="352" y="241" text-anchor="start" font-size="27" font-weight="700" fill="#62e5ff">立项与组队</text>
+<text x="535" y="241" text-anchor="start" font-size="24" font-weight="500" fill="#f3f7ff">工作空间、简报、选题、止损线、团队和工具安装</text>
+<path d="M244 337C289 337 273 308 320 308" fill="none" stroke="#62e5ff" stroke-opacity="0.76" stroke-width="2"/>
+<circle cx="320" cy="308" r="28" fill="url(#a62e5ff)" opacity="0.44"/>
+<ellipse cx="320" cy="308" rx="4" ry="4" stroke="#62e5ff" stroke-width="1" stroke-opacity="1" fill="#f3f7ff" transform="rotate(0 320 308)"/>
+<text x="352" y="317" text-anchor="start" font-size="27" font-weight="700" fill="#62e5ff">验收与风险</text>
+<text x="535" y="317" text-anchor="start" font-size="24" font-weight="500" fill="#f3f7ff">每阶段指标、阈值及变更，有条件通过的风险</text>
+<path d="M244 337C289 337 273 384 320 384" fill="none" stroke="#b39aff" stroke-opacity="0.76" stroke-width="2"/>
+<circle cx="320" cy="384" r="28" fill="url(#ab39aff)" opacity="0.44"/>
+<ellipse cx="320" cy="384" rx="4" ry="4" stroke="#b39aff" stroke-width="1" stroke-opacity="1" fill="#f3f7ff" transform="rotate(0 320 384)"/>
+<text x="352" y="393" text-anchor="start" font-size="27" font-weight="700" fill="#b39aff">外部操作</text>
+<text x="535" y="393" text-anchor="start" font-size="24" font-weight="500" fill="#f3f7ff">对外发布、付费、不可逆操作</text>
+<path d="M244 337C289 337 273 460 320 460" fill="none" stroke="#b39aff" stroke-opacity="0.76" stroke-width="2"/>
+<circle cx="320" cy="460" r="28" fill="url(#ab39aff)" opacity="0.44"/>
+<ellipse cx="320" cy="460" rx="4" ry="4" stroke="#b39aff" stroke-width="1" stroke-opacity="1" fill="#f3f7ff" transform="rotate(0 320 460)"/>
+<text x="352" y="469" text-anchor="start" font-size="27" font-weight="700" fill="#b39aff">资产与规则</text>
+<text x="535" y="469" text-anchor="start" font-size="24" font-weight="500" fill="#f3f7ff">升级为技能或规则、修订方法论、淘汰资产</text>
+<path d="M60 525H1140" fill="none" stroke="#385076" stroke-opacity="1" stroke-width="1.5"/>
+<text x="62" y="609" text-anchor="start" font-size="26" font-weight="500" fill="#f3f7ff">受影响的工作</text>
+<text x="62" y="701" text-anchor="start" font-size="26" font-weight="500" fill="#f3f7ff">其他工作</text>
+<path d="M260 600H414" fill="none" stroke="#ffc783" stroke-opacity="0.042" stroke-width="12.2"/>
+<path d="M260 600H414" fill="none" stroke="#ffc783" stroke-opacity="0.08" stroke-width="6.2"/>
+<path d="M260 600H414" fill="none" stroke="#ffc783" stroke-opacity="0.88" stroke-width="2.2"/>
+<path d="M-14-6L1 0L-14 6L-10 0Z" transform="translate(414 600) rotate(0) scale(1)" fill="#ffc783"/>
+<circle cx="454" cy="600" r="78" fill="url(#affc783)" opacity="0.26"/>
+<ellipse cx="454" cy="600" rx="36" ry="36" stroke="#ffc783" stroke-width="1.2" stroke-opacity="0.22" fill="none" transform="rotate(0 454 600)"/>
+<ellipse cx="454" cy="600" rx="30" ry="30" stroke="#ffc783" stroke-width="1.8" stroke-opacity="0.86" fill="url(#en)" transform="rotate(0 454 600)"/>
+<path d="M427.6 580.2a33 33 0 0 1 26.4 -13.2" fill="none" stroke="#ffc783" stroke-opacity="1" stroke-width="2.7"/>
+<circle cx="454" cy="567" r="19.599999999999998" fill="url(#affc783)" opacity="0.44"/>
+<ellipse cx="454" cy="567" rx="2.8" ry="2.8" stroke="#ffc783" stroke-width="1" stroke-opacity="1" fill="#f3f7ff" transform="rotate(0 454 567)"/>
+<g transform="translate(454 600) scale(0.6521739130434783)">
+<path d="M-8-14V14M8-14V14" fill="none" stroke="#ffc783" stroke-opacity="1" stroke-width="3.2"/>
+</g>
+<text x="597" y="609" text-anchor="middle" font-size="26" font-weight="500" fill="#ffc783">等待你确认</text>
+<path d="M703 600H767" fill="none" stroke="#62e5ff" stroke-opacity="0.042" stroke-width="12.2"/>
+<path d="M703 600H767" fill="none" stroke="#62e5ff" stroke-opacity="0.08" stroke-width="6.2"/>
+<path d="M703 600H767" fill="none" stroke="#62e5ff" stroke-opacity="0.88" stroke-width="2.2"/>
+<path d="M-14-6L1 0L-14 6L-10 0Z" transform="translate(767 600) rotate(0) scale(1)" fill="#62e5ff"/>
+<text x="863" y="609" text-anchor="middle" font-size="26" font-weight="500" fill="#62e5ff">记录决定</text>
+<path d="M957 600H1025" fill="none" stroke="#62e5ff" stroke-opacity="0.042" stroke-width="12.2"/>
+<path d="M957 600H1025" fill="none" stroke="#62e5ff" stroke-opacity="0.08" stroke-width="6.2"/>
+<path d="M957 600H1025" fill="none" stroke="#62e5ff" stroke-opacity="0.88" stroke-width="2.2"/>
+<path d="M-14-6L1 0L-14 6L-10 0Z" transform="translate(1025 600) rotate(0) scale(1)" fill="#62e5ff"/>
+<text x="1092" y="609" text-anchor="middle" font-size="26" font-weight="500" fill="#f3f7ff">恢复</text>
+<path d="M260 692H1025" fill="none" stroke="#61f3ca" stroke-opacity="0.042" stroke-width="12.2"/>
+<path d="M260 692H1025" fill="none" stroke="#61f3ca" stroke-opacity="0.08" stroke-width="6.2"/>
+<path d="M260 692H1025" fill="none" stroke="#61f3ca" stroke-opacity="0.88" stroke-width="2.2"/>
+<path d="M-14-6L1 0L-14 6L-10 0Z" transform="translate(1025 692) rotate(0) scale(1)" fill="#61f3ca"/>
+<circle cx="454" cy="692" r="28" fill="url(#a61f3ca)" opacity="0.44"/>
+<ellipse cx="454" cy="692" rx="4" ry="4" stroke="#61f3ca" stroke-width="1" stroke-opacity="1" fill="#f3f7ff" transform="rotate(0 454 692)"/>
+<circle cx="863" cy="692" r="28" fill="url(#a61f3ca)" opacity="0.44"/>
+<ellipse cx="863" cy="692" rx="4" ry="4" stroke="#61f3ca" stroke-width="1" stroke-opacity="1" fill="#f3f7ff" transform="rotate(0 863 692)"/>
+<text x="1092" y="701" text-anchor="middle" font-size="26" font-weight="500" fill="#61f3ca">继续</text>
+</svg>

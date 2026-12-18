@@ -1,0 +1,5 @@
+interface:
+  display_name: "Genesis"
+  short_description: "把想法经七个阶段落地成产物，并沉淀可复用资产"
+policy:
+  allow_implicit_invocation: false

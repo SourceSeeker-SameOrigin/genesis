@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="835" viewBox="0 0 1200 835" role="img" aria-labelledby="title desc" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">按任务组建专业团队</title><desc id="desc">依次检索内置角色、工作空间、本机技能和工具。用户确认名单后，总调度派发任务，各专业角色交叉评审。</desc>
+<defs>
+<linearGradient id="br" gradientUnits="userSpaceOnUse" x1="80" x2="1120"><stop stop-color="#62e5ff"/><stop offset=".53" stop-color="#789bff"/><stop offset="1" stop-color="#b39aff"/></linearGradient>
+<linearGradient id="en" x1="0" x2=".7" y1="0" y2="1"><stop stop-color="#16345b"/><stop offset="1" stop-color="#0b122a"/></linearGradient>
+<linearGradient id="bl" x1="0" x2=".7" y1="0" y2="1"><stop stop-color="#221e4b"/><stop offset="1" stop-color="#0d1229"/></linearGradient>
+<radialGradient id="a62e5ff"><stop stop-color="#62e5ff"/><stop offset=".43" stop-color="#62e5ff" stop-opacity=".23"/><stop offset="1" stop-color="#62e5ff" stop-opacity="0"/></radialGradient>
+<radialGradient id="ab39aff"><stop stop-color="#b39aff"/><stop offset=".43" stop-color="#b39aff" stop-opacity=".23"/><stop offset="1" stop-color="#b39aff" stop-opacity="0"/></radialGradient>
+<radialGradient id="a61f3ca"><stop stop-color="#61f3ca"/><stop offset=".43" stop-color="#61f3ca" stop-opacity=".23"/><stop offset="1" stop-color="#61f3ca" stop-opacity="0"/></radialGradient>
+<radialGradient id="affc783"><stop stop-color="#ffc783"/><stop offset=".43" stop-color="#ffc783" stop-opacity=".23"/><stop offset="1" stop-color="#ffc783" stop-opacity="0"/></radialGradient>
+<pattern width="24" height="24" patternUnits="userSpaceOnUse" id="grid"><circle cx="12" cy="12" r="1" fill="#748ec8" opacity=".17"/></pattern>
+</defs>
+<rect width="1200" height="835" rx="24" fill="#070b19"/>
+<rect x="1" y="1" width="1198" height="833" rx="23" fill="url(#grid)" stroke="#253453" stroke-width="2"/>
+<circle cx="310" cy="350.7" r="306" fill="url(#a62e5ff)" opacity="0.052"/>
+<circle cx="875" cy="501" r="318" fill="url(#ab39aff)" opacity="0.084"/>
+<text x="58" y="77" text-anchor="start" font-size="40" font-weight="700" fill="#f3f7ff">按任务组建专业团队</text>
+<text x="60" y="124" text-anchor="start" font-size="25" font-weight="500" fill="#bbcae5">总调度先查找现有能力。缺什么，就请能力锻造师补什么。</text>
+<text x="1140" y="66" text-anchor="end" font-size="20" font-weight="600" fill="#62e5ff" font-family="SFMono-Regular,Menlo,Consolas,monospace" letter-spacing="1.8">G / 01</text>
+<text x="1140" y="102" text-anchor="end" font-size="17" font-weight="600" fill="#849bbb" font-family="SFMono-Regular,Menlo,Consolas,monospace" letter-spacing="1.8">AGENT ROUTING</text>
+<path d="M60 160H1140" fill="none" stroke="#385076" stroke-opacity="0.85" stroke-width="1.4"/>
+<path d="M60 160H122" fill="none" stroke="#62e5ff" stroke-opacity="1" stroke-width="3"/>
+<path d="M1102 164l5-8" fill="none" stroke="#849bbb" stroke-opacity="0.65" stroke-width="1.3"/>
+<path d="M1111 164l5-8" fill="none" stroke="#849bbb" stroke-opacity="0.65" stroke-width="1.3"/>
+<path d="M1120 164l5-8" fill="none" stroke="#849bbb" stroke-opacity="0.65" stroke-width="1.3"/>
+<path d="M1129 164l5-8" fill="none" stroke="#849bbb" stroke-opacity="0.65" stroke-width="1.3"/>
+<path d="M1138 164l5-8" fill="none" stroke="#849bbb" stroke-opacity="0.65" stroke-width="1.3"/>
+<path d="M94 239H1108" fill="none" stroke="url(#br)" stroke-opacity="0.042" stroke-width="12.2"/>
+<path d="M94 239H1108" fill="none" stroke="url(#br)" stroke-opacity="0.08" stroke-width="6.2"/>
+<path d="M94 239H1108" fill="none" stroke="url(#br)" stroke-opacity="0.88" stroke-width="2.2"/>
+<ellipse cx="150" cy="239" rx="22" ry="22" stroke="#62e5ff" stroke-width="2" stroke-opacity="1" fill="#070b19" transform="rotate(0 150 239)"/>
+<text x="150" y="246" text-anchor="middle" font-size="17" font-weight="600" fill="#62e5ff" font-family="SFMono-Regular,Menlo,Consolas,monospace" letter-spacing="1.8">01</text>
+<text x="150" y="310" text-anchor="middle" font-size="27" font-weight="700" fill="#f3f7ff">内置角色</text>
+<path d="M-14-6L1 0L-14 6L-10 0Z" transform="translate(309 239) rotate(0) scale(1)" fill="#62e5ff"/>
+<ellipse cx="450" cy="239" rx="22" ry="22" stroke="#62e5ff" stroke-width="2" stroke-opacity="1" fill="#070b19" transform="rotate(0 450 239)"/>
+<text x="450" y="246" text-anchor="middle" font-size="17" font-weight="600" fill="#62e5ff" font-family="SFMono-Regular,Menlo,Consolas,monospace" letter-spacing="1.8">02</text>
+<text x="450" y="310" text-anchor="middle" font-size="27" font-weight="700" fill="#f3f7ff">工作空间资产</text>
+<path d="M-14-6L1 0L-14 6L-10 0Z" transform="translate(609 239) rotate(0) scale(1)" fill="#62e5ff"/>
+<ellipse cx="750" cy="239" rx="22" ry="22" stroke="#b39aff" stroke-width="2" stroke-opacity="1" fill="#070b19" transform="rotate(0 750 239)"/>
+<text x="750" y="246" text-anchor="middle" font-size="17" font-weight="600" fill="#b39aff" font-family="SFMono-Regular,Menlo,Consolas,monospace" letter-spacing="1.8">03</text>
+<text x="750" y="310" text-anchor="middle" font-size="27" font-weight="700" fill="#f3f7ff">本机技能目录</text>
+<path d="M-14-6L1 0L-14 6L-10 0Z" transform="translate(909 239) rotate(0) scale(1)" fill="#b39aff"/>
+<ellipse cx="1050" cy="239" rx="22" ry="22" stroke="#b39aff" stroke-width="2" stroke-opacity="1" fill="#070b19" transform="rotate(0 1050 239)"/>
+<text x="1050" y="246" text-anchor="middle" font-size="17" font-weight="600" fill="#b39aff" font-family="SFMono-Regular,Menlo,Consolas,monospace" letter-spacing="1.8">04</text>
+<text x="1050" y="310" text-anchor="middle" font-size="27" font-weight="700" fill="#f3f7ff">当前可用工具</text>
+<path d="M150 347V414Q150 455 191 455H482" fill="none" stroke="#62e5ff" stroke-opacity="0.042" stroke-width="12.2"/>
+<path d="M150 347V414Q150 455 191 455H482" fill="none" stroke="#62e5ff" stroke-opacity="0.08" stroke-width="6.2"/>
+<path d="M150 347V414Q150 455 191 455H482" fill="none" stroke="#62e5ff" stroke-opacity="0.88" stroke-width="2.2"/>
+<path d="M-14-6L1 0L-14 6L-10 0Z" transform="translate(482 455) rotate(0) scale(1)" fill="#62e5ff"/>
+<path d="M1050 347V396" fill="none" stroke="#b39aff" stroke-opacity="0.042" stroke-width="12.2"/>
+<path d="M1050 347V396" fill="none" stroke="#b39aff" stroke-opacity="0.08" stroke-width="6.2"/>
+<path d="M1050 347V396" fill="none" stroke="#b39aff" stroke-opacity="0.88" stroke-width="2.2"/>
+<path d="M-14-6L1 0L-14 6L-10 0Z" transform="translate(1050 396) rotate(90) scale(1)" fill="#b39aff"/>
+<path d="M987 455H719" fill="none" stroke="#b39aff" stroke-opacity="0.042" stroke-width="12.2"/>
+<path d="M987 455H719" fill="none" stroke="#b39aff" stroke-opacity="0.08" stroke-width="6.2"/>
+<path d="M987 455H719" fill="none" stroke="#b39aff" stroke-opacity="0.88" stroke-width="2.2"/>
+<path d="M-14-6L1 0L-14 6L-10 0Z" transform="translate(719 455) rotate(180) scale(1)" fill="#b39aff"/>
+<circle cx="1050" cy="455" r="111.8" fill="url(#ab39aff)" opacity="0.26"/>
+<ellipse cx="1050" cy="455" rx="49" ry="49" stroke="#b39aff" stroke-width="1.2" stroke-opacity="0.22" fill="none" transform="rotate(0 1050 455)"/>
+<ellipse cx="1050" cy="455" rx="43" ry="43" stroke="#b39aff" stroke-width="1.8" stroke-opacity="0.86" fill="url(#bl)" transform="rotate(0 1050 455)"/>
+<path d="M1012.16 426.62a47.300000000000004 47.300000000000004 0 0 1 37.84 -18.92" fill="none" stroke="#b39aff" stroke-opacity="1" stroke-width="2.7"/>
+<circle cx="1050" cy="407.7" r="19.599999999999998" fill="url(#ab39aff)" opacity="0.44"/>
+<ellipse cx="1050" cy="407.7" rx="2.8" ry="2.8" stroke="#b39aff" stroke-width="1" stroke-opacity="1" fill="#f3f7ff" transform="rotate(0 1050 407.7)"/>
+<g transform="translate(1050 455) scale(0.9347826086956522)">
+<path d="M-19 8L11-22L22-11L-8 19L-22 22ZM4-15L15-4M-19 8L-8 19" fill="none" stroke="#b39aff" stroke-opacity="1" stroke-width="3.2"/>
+</g>
+<circle cx="600" cy="455" r="164.5" fill="url(#ab39aff)" opacity="0.28"/>
+<circle cx="579" cy="430" r="126" fill="url(#a62e5ff)" opacity="0.22"/>
+<ellipse cx="600" cy="455" rx="79.1" ry="36.4" stroke="#62e5ff" stroke-width="1.9" stroke-opacity="0.95" fill="none" transform="rotate(30 600 455)"/>
+<ellipse cx="600" cy="455" rx="79.1" ry="36.4" stroke="#b39aff" stroke-width="1.9" stroke-opacity="0.95" fill="none" transform="rotate(90 600 455)"/>
+<ellipse cx="600" cy="455" rx="79.1" ry="36.4" stroke="#62e5ff" stroke-width="1.9" stroke-opacity="0.95" fill="none" transform="rotate(150 600 455)"/>
+<path d="M684.7 455l8 0" fill="none" stroke="#bbcae5" stroke-opacity="0.55" stroke-width="1.6"/>
+<path d="M682.8491017821533 472.61012021226423l2.934442802201417 0.623735072453278" fill="none" stroke="#bbcae5" stroke-opacity="0.55" stroke-width="1.6"/>
+<path d="M677.3773002623283 489.4505936685203l2.7406363729278027 1.2202099292274005" fill="none" stroke="#bbcae5" stroke-opacity="0.55" stroke-width="1.6"/>
+<path d="M668.523739423558 504.7854108691725l2.4270509831248424 1.7633557568774194" fill="none" stroke="#bbcae5" stroke-opacity="0.55" stroke-width="1.6"/>
+<path d="M656.6753623585953 517.9443667179353l2.0073918190765747 2.229434476432183" fill="none" stroke="#bbcae5" stroke-opacity="0.55" stroke-width="1.6"/>
+<path d="M642.35 528.3523517005419l4.000000000000001 6.928203230275509" fill="none" stroke="#bbcae5" stroke-opacity="0.55" stroke-width="1.6"/>
+<path d="M626.173739423558 535.5544869301995l0.9270509831248424 2.8531695488854605" fill="none" stroke="#bbcae5" stroke-opacity="0.55" stroke-width="1.6"/>
+<path d="M608.8535608387702 539.2360045376928l0.31358538980296036 2.9835656861048196" fill="none" stroke="#bbcae5" stroke-opacity="0.55" stroke-width="1.6"/>
+<path d="M591.1464391612298 539.2360045376928l-0.31358538980296 2.98356568610482" fill="none" stroke="#bbcae5" stroke-opacity="0.55" stroke-width="1.6"/>
+<path d="M573.826260576442 535.5544869301996l-0.927050983124842 2.853169548885461" fill="none" stroke="#bbcae5" stroke-opacity="0.55" stroke-width="1.6"/>
+<path d="M557.65 528.3523517005419l-3.9999999999999982 6.92820323027551" fill="none" stroke="#bbcae5" stroke-opacity="0.55" stroke-width="1.6"/>
+<path d="M543.3246376414047 517.9443667179353l-2.007391819076574 2.2294344764321834" fill="none" stroke="#bbcae5" stroke-opacity="0.55" stroke-width="1.6"/>
+<path d="M531.476260576442 504.7854108691725l-2.427050983124842 1.7633557568774196" fill="none" stroke="#bbcae5" stroke-opacity="0.55" stroke-width="1.6"/>
+<path d="M522.6226997376717 489.45059366852024l-2.7406363729278027 1.2202099292274" fill="none" stroke="#bbcae5" stroke-opacity="0.55" stroke-width="1.6"/>
+<path d="M517.1508982178467 472.61012021226423l-2.934442802201417 0.623735072453278" fill="none" stroke="#bbcae5" stroke-opacity="0.55" stroke-width="1.6"/>
+<path d="M515.3 455.00000000000006l-8 4.532431118118384e-15" fill="none" stroke="#bbcae5" stroke-opacity="0.55" stroke-width="1.6"/>
+<path d="M517.1508982178467 437.3898797877358l-2.934442802201417 -0.6237350724532772" fill="none" stroke="#bbcae5" stroke-opacity="0.55" stroke-width="1.6"/>
+<path d="M522.6226997376717 420.5494063314797l-2.7406363729278027 -1.2202099292274007" fill="none" stroke="#bbcae5" stroke-opacity="0.55" stroke-width="1.6"/>
+<path d="M531.476260576442 405.21458913082756l-2.4270509831248424 -1.7633557568774192" fill="none" stroke="#bbcae5" stroke-opacity="0.55" stroke-width="1.6"/>
+<path d="M543.3246376414047 392.0556332820647l-2.0073918190765756 -2.229434476432182" fill="none" stroke="#bbcae5" stroke-opacity="0.55" stroke-width="1.6"/>
+<path d="M557.65 381.64764829945807l-4.0000000000000036 -6.928203230275508" fill="none" stroke="#bbcae5" stroke-opacity="0.55" stroke-width="1.6"/>
+<path d="M573.8262605764419 374.4455130698005l-0.9270509831248427 -2.8531695488854605" fill="none" stroke="#bbcae5" stroke-opacity="0.55" stroke-width="1.6"/>
+<path d="M591.1464391612296 370.76399546230726l-0.3135853898029627 -2.9835656861048196" fill="none" stroke="#bbcae5" stroke-opacity="0.55" stroke-width="1.6"/>
+<path d="M608.8535608387702 370.7639954623072l0.31358538980295897 -2.98356568610482" fill="none" stroke="#bbcae5" stroke-opacity="0.55" stroke-width="1.6"/>
+<path d="M626.173739423558 374.4455130698005l0.9270509831248417 -2.853169548885461" fill="none" stroke="#bbcae5" stroke-opacity="0.55" stroke-width="1.6"/>
+<path d="M642.35 381.64764829945807l4.000000000000001 -6.928203230275509" fill="none" stroke="#bbcae5" stroke-opacity="0.55" stroke-width="1.6"/>
+<path d="M656.6753623585953 392.0556332820647l2.0073918190765756 -2.229434476432182" fill="none" stroke="#bbcae5" stroke-opacity="0.55" stroke-width="1.6"/>
+<path d="M668.523739423558 405.2145891308275l2.427050983124842 -1.76335575687742" fill="none" stroke="#bbcae5" stroke-opacity="0.55" stroke-width="1.6"/>
+<path d="M677.3773002623283 420.5494063314797l2.7406363729278027 -1.2202099292274005" fill="none" stroke="#bbcae5" stroke-opacity="0.55" stroke-width="1.6"/>
+<path d="M682.8491017821533 437.3898797877358l2.934442802201417 -0.623735072453277" fill="none" stroke="#bbcae5" stroke-opacity="0.55" stroke-width="1.6"/>
+<circle cx="668.6" cy="494.55" r="28" fill="url(#a62e5ff)" opacity="0.44"/>
+<ellipse cx="668.6" cy="494.55" rx="4" ry="4" stroke="#62e5ff" stroke-width="1" stroke-opacity="1" fill="#f3f7ff" transform="rotate(0 668.6 494.55)"/>
+<circle cx="531.4" cy="494.55" r="28" fill="url(#ab39aff)" opacity="0.44"/>
+<ellipse cx="531.4" cy="494.55" rx="4" ry="4" stroke="#b39aff" stroke-width="1" stroke-opacity="1" fill="#f3f7ff" transform="rotate(0 531.4 494.55)"/>
+<circle cx="600" cy="375.9" r="28" fill="url(#a62e5ff)" opacity="0.44"/>
+<ellipse cx="600" cy="375.9" rx="4" ry="4" stroke="#62e5ff" stroke-width="1" stroke-opacity="1" fill="#f3f7ff" transform="rotate(0 600 375.9)"/>
+<g transform="translate(600 455) scale(1.0606060606060606)">
+<path d="M0-25Q3-2 24 0Q3 3 0 25Q-3 3-24 0Q-3-2 0-25Z" fill="none" stroke="#f3f7ff" stroke-opacity="1" stroke-width="3.2"/>
+</g>
+<text x="150" y="524" text-anchor="middle" font-size="27" font-weight="700" fill="#62e5ff">复用已有能力</text>
+<text x="1050" y="544" text-anchor="middle" font-size="27" font-weight="700" fill="#b39aff">能力锻造师</text>
+<text x="850" y="426" text-anchor="middle" font-size="25" font-weight="500" fill="#b39aff">试运行新角色卡</text>
+<text x="600" y="585" text-anchor="middle" font-size="32" font-weight="700" fill="#f3f7ff">总调度</text>
+<text x="600" y="623" text-anchor="middle" font-size="25" font-weight="500" fill="#bbcae5">用户确认名单后派遣</text>
+<path d="M477 523C394 531 365 652 239 685" fill="none" stroke="#62e5ff" stroke-opacity="0.9" stroke-width="2.6"/>
+<path d="M-14-6L1 0L-14 6L-10 0Z" transform="translate(239 685) rotate(165) scale(1)" fill="#62e5ff"/>
+<path d="M723 523C806 531 835 652 961 685" fill="none" stroke="#b39aff" stroke-opacity="0.9" stroke-width="2.6"/>
+<path d="M-14-6L1 0L-14 6L-10 0Z" transform="translate(961 685) rotate(15) scale(1)" fill="#b39aff"/>
+<path d="M600 642V666" fill="none" stroke="#62e5ff" stroke-opacity="1" stroke-width="2.4"/>
+<path d="M-14-6L1 0L-14 6L-10 0Z" transform="translate(600 667) rotate(90) scale(1)" fill="#62e5ff"/>
+<path d="M227 705H536M664 705H973" fill="none" stroke="url(#br)" stroke-opacity="0.042" stroke-width="12.2"/>
+<path d="M227 705H536M664 705H973" fill="none" stroke="url(#br)" stroke-opacity="0.08" stroke-width="6.2"/>
+<path d="M227 705H536M664 705H973" fill="none" stroke="url(#br)" stroke-opacity="0.88" stroke-width="2.2"/>
+<path d="M-14-6L1 0L-14 6L-10 0Z" transform="translate(227 705) rotate(180) scale(1)" fill="#62e5ff"/>
+<path d="M-14-6L1 0L-14 6L-10 0Z" transform="translate(664 705) rotate(180) scale(1)" fill="#62e5ff"/>
+<path d="M-14-6L1 0L-14 6L-10 0Z" transform="translate(536 705) rotate(0) scale(1)" fill="#b39aff"/>
+<path d="M-14-6L1 0L-14 6L-10 0Z" transform="translate(973 705) rotate(0) scale(1)" fill="#b39aff"/>
+<text x="381" y="685" text-anchor="middle" font-size="24" font-weight="500" fill="#62e5ff">交叉评审</text>
+<text x="819" y="685" text-anchor="middle" font-size="24" font-weight="500" fill="#b39aff">交叉评审</text>
+<circle cx="166" cy="705" r="96.2" fill="url(#a62e5ff)" opacity="0.26"/>
+<ellipse cx="166" cy="705" rx="43" ry="43" stroke="#62e5ff" stroke-width="1.2" stroke-opacity="0.22" fill="none" transform="rotate(0 166 705)"/>
+<ellipse cx="166" cy="705" rx="37" ry="37" stroke="#62e5ff" stroke-width="1.8" stroke-opacity="0.86" fill="url(#en)" transform="rotate(0 166 705)"/>
+<path d="M133.44 680.58a40.7 40.7 0 0 1 32.56 -16.28" fill="none" stroke="#62e5ff" stroke-opacity="1" stroke-width="2.7"/>
+<circle cx="166" cy="664.3" r="19.599999999999998" fill="url(#a62e5ff)" opacity="0.44"/>
+<ellipse cx="166" cy="664.3" rx="2.8" ry="2.8" stroke="#62e5ff" stroke-width="1" stroke-opacity="1" fill="#f3f7ff" transform="rotate(0 166 664.3)"/>
+<g transform="translate(166 705) scale(0.8043478260869565)">
+<path d="M-22-5a17 17 0 1 0 34 0a17 17 0 1 0-34 0M8 8L22 22M-12-5H2M-5-12V2" fill="none" stroke="#62e5ff" stroke-opacity="1" stroke-width="3.2"/>
+</g>
+<text x="166" y="786" text-anchor="middle" font-size="27" font-weight="700" fill="#f3f7ff">研究角色</text>
+<circle cx="600" cy="705" r="96.2" fill="url(#a62e5ff)" opacity="0.26"/>
+<ellipse cx="600" cy="705" rx="43" ry="43" stroke="#62e5ff" stroke-width="1.2" stroke-opacity="0.22" fill="none" transform="rotate(0 600 705)"/>
+<ellipse cx="600" cy="705" rx="37" ry="37" stroke="#62e5ff" stroke-width="1.8" stroke-opacity="0.86" fill="url(#en)" transform="rotate(0 600 705)"/>
+<path d="M567.44 680.58a40.7 40.7 0 0 1 32.56 -16.28" fill="none" stroke="#62e5ff" stroke-opacity="1" stroke-width="2.7"/>
+<circle cx="600" cy="664.3" r="19.599999999999998" fill="url(#a62e5ff)" opacity="0.44"/>
+<ellipse cx="600" cy="664.3" rx="2.8" ry="2.8" stroke="#62e5ff" stroke-width="1" stroke-opacity="1" fill="#f3f7ff" transform="rotate(0 600 664.3)"/>
+<g transform="translate(600 705) scale(0.8043478260869565)">
+<path d="M0-25L23-12V12L0 25L-23 12V-12ZM-23-12L0 1L23-12M0 1V25M-12-18L11-5V4" fill="none" stroke="#62e5ff" stroke-opacity="1" stroke-width="3.2"/>
+</g>
+<text x="600" y="786" text-anchor="middle" font-size="27" font-weight="700" fill="#f3f7ff">制作角色</text>
+<circle cx="1034" cy="705" r="96.2" fill="url(#ab39aff)" opacity="0.26"/>
+<ellipse cx="1034" cy="705" rx="43" ry="43" stroke="#b39aff" stroke-width="1.2" stroke-opacity="0.22" fill="none" transform="rotate(0 1034 705)"/>
+<ellipse cx="1034" cy="705" rx="37" ry="37" stroke="#b39aff" stroke-width="1.8" stroke-opacity="0.86" fill="url(#bl)" transform="rotate(0 1034 705)"/>
+<path d="M1001.44 680.58a40.7 40.7 0 0 1 32.56 -16.28" fill="none" stroke="#b39aff" stroke-opacity="1" stroke-width="2.7"/>
+<circle cx="1034" cy="664.3" r="19.599999999999998" fill="url(#ab39aff)" opacity="0.44"/>
+<ellipse cx="1034" cy="664.3" rx="2.8" ry="2.8" stroke="#b39aff" stroke-width="1" stroke-opacity="1" fill="#f3f7ff" transform="rotate(0 1034 664.3)"/>
+<g transform="translate(1034 705) scale(0.8043478260869565)">
+<path d="M0-25L22-17V-3Q22 15 0 26Q-22 15-22-3V-17ZM-10 0L-3 7L10-7" fill="none" stroke="#b39aff" stroke-opacity="1" stroke-width="3.2"/>
+</g>
+<text x="1034" y="786" text-anchor="middle" font-size="27" font-weight="700" fill="#f3f7ff">测试角色</text>
+<text x="79" y="614" text-anchor="start" font-size="22" font-weight="500" fill="#849bbb">分工示例</text>
+</svg>

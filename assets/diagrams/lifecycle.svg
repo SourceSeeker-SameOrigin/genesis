@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="747" viewBox="0 0 1200 747" role="img" aria-labelledby="title desc" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">从灵感到复盘的七个阶段</title><desc id="desc">从 S1 灵感到 S4 执行沿上排向右推进，再从 S5 验证到 S7 复盘沿下排向左推进。</desc>
+<defs>
+<linearGradient id="br" gradientUnits="userSpaceOnUse" x1="80" x2="1120"><stop stop-color="#62e5ff"/><stop offset=".53" stop-color="#789bff"/><stop offset="1" stop-color="#b39aff"/></linearGradient>
+<linearGradient id="en" x1="0" x2=".7" y1="0" y2="1"><stop stop-color="#16345b"/><stop offset="1" stop-color="#0b122a"/></linearGradient>
+<linearGradient id="bl" x1="0" x2=".7" y1="0" y2="1"><stop stop-color="#221e4b"/><stop offset="1" stop-color="#0d1229"/></linearGradient>
+<radialGradient id="a62e5ff"><stop stop-color="#62e5ff"/><stop offset=".43" stop-color="#62e5ff" stop-opacity=".23"/><stop offset="1" stop-color="#62e5ff" stop-opacity="0"/></radialGradient>
+<radialGradient id="ab39aff"><stop stop-color="#b39aff"/><stop offset=".43" stop-color="#b39aff" stop-opacity=".23"/><stop offset="1" stop-color="#b39aff" stop-opacity="0"/></radialGradient>
+<radialGradient id="a61f3ca"><stop stop-color="#61f3ca"/><stop offset=".43" stop-color="#61f3ca" stop-opacity=".23"/><stop offset="1" stop-color="#61f3ca" stop-opacity="0"/></radialGradient>
+<radialGradient id="affc783"><stop stop-color="#ffc783"/><stop offset=".43" stop-color="#ffc783" stop-opacity=".23"/><stop offset="1" stop-color="#ffc783" stop-opacity="0"/></radialGradient>
+<pattern width="24" height="24" patternUnits="userSpaceOnUse" id="grid"><circle cx="12" cy="12" r="1" fill="#748ec8" opacity=".17"/></pattern>
+</defs>
+<rect width="1200" height="747" rx="24" fill="#070b19"/>
+<rect x="1" y="1" width="1198" height="745" rx="23" fill="url(#grid)" stroke="#253453" stroke-width="2"/>
+<circle cx="310" cy="313.74" r="306" fill="url(#a62e5ff)" opacity="0.052"/>
+<circle cx="875" cy="448.2" r="318" fill="url(#ab39aff)" opacity="0.084"/>
+<text x="58" y="77" text-anchor="start" font-size="40" font-weight="700" fill="#f3f7ff">从灵感到复盘的七个阶段</text>
+<text x="60" y="124" text-anchor="start" font-size="25" font-weight="500" fill="#bbcae5">每个阶段都要先定指标，再执行、独立审查并记录可复用的成果。</text>
+<text x="1140" y="66" text-anchor="end" font-size="20" font-weight="600" fill="#62e5ff" font-family="SFMono-Regular,Menlo,Consolas,monospace" letter-spacing="1.8">G / 02</text>
+<text x="1140" y="102" text-anchor="end" font-size="17" font-weight="600" fill="#849bbb" font-family="SFMono-Regular,Menlo,Consolas,monospace" letter-spacing="1.8">LIFECYCLE</text>
+<path d="M60 160H1140" fill="none" stroke="#385076" stroke-opacity="0.85" stroke-width="1.4"/>
+<path d="M60 160H122" fill="none" stroke="#62e5ff" stroke-opacity="1" stroke-width="3"/>
+<path d="M1102 164l5-8" fill="none" stroke="#849bbb" stroke-opacity="0.65" stroke-width="1.3"/>
+<path d="M1111 164l5-8" fill="none" stroke="#849bbb" stroke-opacity="0.65" stroke-width="1.3"/>
+<path d="M1120 164l5-8" fill="none" stroke="#849bbb" stroke-opacity="0.65" stroke-width="1.3"/>
+<path d="M1129 164l5-8" fill="none" stroke="#849bbb" stroke-opacity="0.65" stroke-width="1.3"/>
+<path d="M1138 164l5-8" fill="none" stroke="#849bbb" stroke-opacity="0.65" stroke-width="1.3"/>
+<path d="M154 281H1028C1170 281 1170 541 1028 541H154" fill="none" stroke="url(#br)" stroke-opacity="0.042" stroke-width="12.2"/>
+<path d="M154 281H1028C1170 281 1170 541 1028 541H154" fill="none" stroke="url(#br)" stroke-opacity="0.08" stroke-width="6.2"/>
+<path d="M154 281H1028C1170 281 1170 541 1028 541H154" fill="none" stroke="url(#br)" stroke-opacity="0.88" stroke-width="2.2"/>
+<path d="M-14-6L1 0L-14 6L-10 0Z" transform="translate(297 281) rotate(0) scale(1)" fill="#62e5ff"/>
+<path d="M-14-6L1 0L-14 6L-10 0Z" transform="translate(295 541) rotate(180) scale(1)" fill="#62e5ff"/>
+<path d="M-14-6L1 0L-14 6L-10 0Z" transform="translate(589 281) rotate(0) scale(1)" fill="#62e5ff"/>
+<path d="M-14-6L1 0L-14 6L-10 0Z" transform="translate(587 541) rotate(180) scale(1)" fill="#62e5ff"/>
+<path d="M-14-6L1 0L-14 6L-10 0Z" transform="translate(881 281) rotate(0) scale(1)" fill="#b39aff"/>
+<path d="M-14-6L1 0L-14 6L-10 0Z" transform="translate(879 541) rotate(180) scale(1)" fill="#b39aff"/>
+<path d="M-14-6L1 0L-14 6L-10 0Z" transform="translate(1134 417) rotate(90) scale(1)" fill="#b39aff"/>
+<circle cx="154" cy="281" r="135.20000000000002" fill="url(#a62e5ff)" opacity="0.26"/>
+<ellipse cx="154" cy="281" rx="58" ry="58" stroke="#62e5ff" stroke-width="1.2" stroke-opacity="0.22" fill="none" transform="rotate(0 154 281)"/>
+<ellipse cx="154" cy="281" rx="52" ry="52" stroke="#62e5ff" stroke-width="1.8" stroke-opacity="0.86" fill="url(#en)" transform="rotate(0 154 281)"/>
+<path d="M108.24000000000001 246.68a57.2 57.2 0 0 1 45.76 -22.88" fill="none" stroke="#62e5ff" stroke-opacity="1" stroke-width="2.7"/>
+<circle cx="154" cy="223.8" r="19.599999999999998" fill="url(#a62e5ff)" opacity="0.44"/>
+<ellipse cx="154" cy="223.8" rx="2.8" ry="2.8" stroke="#62e5ff" stroke-width="1" stroke-opacity="1" fill="#f3f7ff" transform="rotate(0 154 223.8)"/>
+<g transform="translate(154 281) scale(1.1304347826086956)">
+<path d="M-7 11C-7 3-17 2-17-10A17 17 0 1 1 17-10C17 2 7 3 7 11ZM-6 18H6M-3 24H3M0 10V-2L-6-8M0-2L6-8" fill="none" stroke="#62e5ff" stroke-opacity="1" stroke-width="3.2"/>
+</g>
+<text x="112" y="392" text-anchor="middle" font-size="23" font-weight="600" fill="#62e5ff" font-family="SFMono-Regular,Menlo,Consolas,monospace" letter-spacing="1.8">S1</text>
+<text x="182" y="393" text-anchor="middle" font-size="32" font-weight="700" fill="#f3f7ff">灵感</text>
+<text x="154" y="438" text-anchor="middle" font-size="25" font-weight="500" fill="#bbcae5">发散想法，逐个查证</text>
+<circle cx="446" cy="281" r="135.20000000000002" fill="url(#a62e5ff)" opacity="0.26"/>
+<ellipse cx="446" cy="281" rx="58" ry="58" stroke="#62e5ff" stroke-width="1.2" stroke-opacity="0.22" fill="none" transform="rotate(0 446 281)"/>
+<ellipse cx="446" cy="281" rx="52" ry="52" stroke="#62e5ff" stroke-width="1.8" stroke-opacity="0.86" fill="url(#en)" transform="rotate(0 446 281)"/>
+<path d="M400.24 246.68a57.2 57.2 0 0 1 45.76 -22.88" fill="none" stroke="#62e5ff" stroke-opacity="1" stroke-width="2.7"/>
+<circle cx="446" cy="223.8" r="19.599999999999998" fill="url(#a62e5ff)" opacity="0.44"/>
+<ellipse cx="446" cy="223.8" rx="2.8" ry="2.8" stroke="#62e5ff" stroke-width="1" stroke-opacity="1" fill="#f3f7ff" transform="rotate(0 446 223.8)"/>
+<g transform="translate(446 281) scale(1.1304347826086956)">
+<path d="M-24-20H24L7 1V16L-7 23V1ZM-15-10H15" fill="none" stroke="#62e5ff" stroke-opacity="1" stroke-width="3.2"/>
+</g>
+<text x="404" y="392" text-anchor="middle" font-size="23" font-weight="600" fill="#62e5ff" font-family="SFMono-Regular,Menlo,Consolas,monospace" letter-spacing="1.8">S2</text>
+<text x="474" y="393" text-anchor="middle" font-size="32" font-weight="700" fill="#f3f7ff">筛选</text>
+<text x="446" y="438" text-anchor="middle" font-size="25" font-weight="500" fill="#bbcae5">选定方案与止损线</text>
+<circle cx="738" cy="281" r="135.20000000000002" fill="url(#a62e5ff)" opacity="0.26"/>
+<ellipse cx="738" cy="281" rx="58" ry="58" stroke="#62e5ff" stroke-width="1.2" stroke-opacity="0.22" fill="none" transform="rotate(0 738 281)"/>
+<ellipse cx="738" cy="281" rx="52" ry="52" stroke="#62e5ff" stroke-width="1.8" stroke-opacity="0.86" fill="url(#en)" transform="rotate(0 738 281)"/>
+<path d="M692.24 246.68a57.2 57.2 0 0 1 45.76 -22.88" fill="none" stroke="#62e5ff" stroke-opacity="1" stroke-width="2.7"/>
+<circle cx="738" cy="223.8" r="19.599999999999998" fill="url(#a62e5ff)" opacity="0.44"/>
+<ellipse cx="738" cy="223.8" rx="2.8" ry="2.8" stroke="#62e5ff" stroke-width="1" stroke-opacity="1" fill="#f3f7ff" transform="rotate(0 738 223.8)"/>
+<g transform="translate(738 281) scale(1.1304347826086956)">
+<path d="M-9-13a9 9 0 1 0 18 0a9 9 0 1 0-18 0M-14 19V11Q-14 0 0 0T14 11V19ZM-17-9a7 7 0 0 0 0 14M17-9a7 7 0 0 1 0 14M-22 19h-5Q-27 10-21 10M22 19h5Q27 10 21 10" fill="none" stroke="#62e5ff" stroke-opacity="1" stroke-width="3.2"/>
+</g>
+<text x="696" y="392" text-anchor="middle" font-size="23" font-weight="600" fill="#62e5ff" font-family="SFMono-Regular,Menlo,Consolas,monospace" letter-spacing="1.8">S3</text>
+<text x="766" y="393" text-anchor="middle" font-size="32" font-weight="700" fill="#f3f7ff">组队</text>
+<text x="738" y="438" text-anchor="middle" font-size="25" font-weight="500" fill="#bbcae5">确认团队和工具</text>
+<circle cx="1030" cy="281" r="135.20000000000002" fill="url(#a62e5ff)" opacity="0.26"/>
+<ellipse cx="1030" cy="281" rx="58" ry="58" stroke="#62e5ff" stroke-width="1.2" stroke-opacity="0.22" fill="none" transform="rotate(0 1030 281)"/>
+<ellipse cx="1030" cy="281" rx="52" ry="52" stroke="#62e5ff" stroke-width="1.8" stroke-opacity="0.86" fill="url(#en)" transform="rotate(0 1030 281)"/>
+<path d="M984.24 246.68a57.2 57.2 0 0 1 45.76 -22.88" fill="none" stroke="#62e5ff" stroke-opacity="1" stroke-width="2.7"/>
+<circle cx="1030" cy="223.8" r="19.599999999999998" fill="url(#a62e5ff)" opacity="0.44"/>
+<ellipse cx="1030" cy="223.8" rx="2.8" ry="2.8" stroke="#62e5ff" stroke-width="1" stroke-opacity="1" fill="#f3f7ff" transform="rotate(0 1030 223.8)"/>
+<g transform="translate(1030 281) scale(1.1304347826086956)">
+<path d="M0-25L23-12V12L0 25L-23 12V-12ZM-23-12L0 1L23-12M0 1V25M-12-18L11-5V4" fill="none" stroke="#62e5ff" stroke-opacity="1" stroke-width="3.2"/>
+</g>
+<text x="988" y="392" text-anchor="middle" font-size="23" font-weight="600" fill="#62e5ff" font-family="SFMono-Regular,Menlo,Consolas,monospace" letter-spacing="1.8">S4</text>
+<text x="1058" y="393" text-anchor="middle" font-size="32" font-weight="700" fill="#f3f7ff">执行</text>
+<text x="1030" y="438" text-anchor="middle" font-size="25" font-weight="500" fill="#bbcae5">制作与互审</text>
+<circle cx="1030" cy="541" r="135.20000000000002" fill="url(#ab39aff)" opacity="0.26"/>
+<ellipse cx="1030" cy="541" rx="58" ry="58" stroke="#b39aff" stroke-width="1.2" stroke-opacity="0.22" fill="none" transform="rotate(0 1030 541)"/>
+<ellipse cx="1030" cy="541" rx="52" ry="52" stroke="#b39aff" stroke-width="1.8" stroke-opacity="0.86" fill="url(#bl)" transform="rotate(0 1030 541)"/>
+<path d="M984.24 506.68a57.2 57.2 0 0 1 45.76 -22.88" fill="none" stroke="#b39aff" stroke-opacity="1" stroke-width="2.7"/>
+<circle cx="1030" cy="483.8" r="19.599999999999998" fill="url(#ab39aff)" opacity="0.44"/>
+<ellipse cx="1030" cy="483.8" rx="2.8" ry="2.8" stroke="#b39aff" stroke-width="1" stroke-opacity="1" fill="#f3f7ff" transform="rotate(0 1030 483.8)"/>
+<g transform="translate(1030 541) scale(1.1304347826086956)">
+<path d="M0-25L22-17V-3Q22 15 0 26Q-22 15-22-3V-17ZM-10 0L-3 7L10-7" fill="none" stroke="#b39aff" stroke-opacity="1" stroke-width="3.2"/>
+</g>
+<text x="988" y="652" text-anchor="middle" font-size="23" font-weight="600" fill="#b39aff" font-family="SFMono-Regular,Menlo,Consolas,monospace" letter-spacing="1.8">S5</text>
+<text x="1058" y="653" text-anchor="middle" font-size="32" font-weight="700" fill="#f3f7ff">验证</text>
+<text x="1030" y="698" text-anchor="middle" font-size="25" font-weight="500" fill="#bbcae5">实测并对照阈值</text>
+<circle cx="738" cy="541" r="135.20000000000002" fill="url(#ab39aff)" opacity="0.26"/>
+<ellipse cx="738" cy="541" rx="58" ry="58" stroke="#b39aff" stroke-width="1.2" stroke-opacity="0.22" fill="none" transform="rotate(0 738 541)"/>
+<ellipse cx="738" cy="541" rx="52" ry="52" stroke="#b39aff" stroke-width="1.8" stroke-opacity="0.86" fill="url(#bl)" transform="rotate(0 738 541)"/>
+<path d="M692.24 506.68a57.2 57.2 0 0 1 45.76 -22.88" fill="none" stroke="#b39aff" stroke-opacity="1" stroke-width="2.7"/>
+<circle cx="738" cy="483.8" r="19.599999999999998" fill="url(#ab39aff)" opacity="0.44"/>
+<ellipse cx="738" cy="483.8" rx="2.8" ry="2.8" stroke="#b39aff" stroke-width="1" stroke-opacity="1" fill="#f3f7ff" transform="rotate(0 738 483.8)"/>
+<g transform="translate(738 541) scale(1.1304347826086956)">
+<path d="M-25-1L24-23L7 24L-3 5ZM-3 5L24-23M-25 21L-14 10M-11 24L-8 21M-25 8L-22 5" fill="none" stroke="#b39aff" stroke-opacity="1" stroke-width="3.2"/>
+</g>
+<text x="696" y="652" text-anchor="middle" font-size="23" font-weight="600" fill="#b39aff" font-family="SFMono-Regular,Menlo,Consolas,monospace" letter-spacing="1.8">S6</text>
+<text x="766" y="653" text-anchor="middle" font-size="32" font-weight="700" fill="#f3f7ff">交付</text>
+<text x="738" y="698" text-anchor="middle" font-size="25" font-weight="500" fill="#bbcae5">交付并准备回滚</text>
+<circle cx="446" cy="541" r="135.20000000000002" fill="url(#ab39aff)" opacity="0.26"/>
+<ellipse cx="446" cy="541" rx="58" ry="58" stroke="#b39aff" stroke-width="1.2" stroke-opacity="0.22" fill="none" transform="rotate(0 446 541)"/>
+<ellipse cx="446" cy="541" rx="52" ry="52" stroke="#b39aff" stroke-width="1.8" stroke-opacity="0.86" fill="url(#bl)" transform="rotate(0 446 541)"/>
+<path d="M400.24 506.68a57.2 57.2 0 0 1 45.76 -22.88" fill="none" stroke="#b39aff" stroke-opacity="1" stroke-width="2.7"/>
+<circle cx="446" cy="483.8" r="19.599999999999998" fill="url(#ab39aff)" opacity="0.44"/>
+<ellipse cx="446" cy="483.8" rx="2.8" ry="2.8" stroke="#b39aff" stroke-width="1" stroke-opacity="1" fill="#f3f7ff" transform="rotate(0 446 483.8)"/>
+<g transform="translate(446 541) scale(1.1304347826086956)">
+<path d="M21-2A21 21 0 0 0-19-9M-20-20L-19-9L-9-12M-21 2A21 21 0 0 0 19 9M20 20L19 9L9 12M0-9V1L8 6" fill="none" stroke="#b39aff" stroke-opacity="1" stroke-width="3.2"/>
+</g>
+<text x="404" y="652" text-anchor="middle" font-size="23" font-weight="600" fill="#b39aff" font-family="SFMono-Regular,Menlo,Consolas,monospace" letter-spacing="1.8">S7</text>
+<text x="474" y="653" text-anchor="middle" font-size="32" font-weight="700" fill="#f3f7ff">复盘</text>
+<text x="446" y="698" text-anchor="middle" font-size="25" font-weight="500" fill="#bbcae5">核对预测与结果</text>
+<circle cx="154" cy="541" r="105" fill="url(#a61f3ca)" opacity="0.22"/>
+<ellipse cx="154" cy="525" rx="48" ry="18" stroke="#61f3ca" stroke-width="2.5" stroke-opacity="0.9" fill="#0c2130" transform="rotate(0 154 525)"/>
+<ellipse cx="154" cy="541" rx="48" ry="18" stroke="#61f3ca" stroke-width="2.5" stroke-opacity="0.9" fill="#0c2130" transform="rotate(0 154 541)"/>
+<ellipse cx="154" cy="557" rx="48" ry="18" stroke="#61f3ca" stroke-width="2.5" stroke-opacity="0.9" fill="#0c2130" transform="rotate(0 154 557)"/>
+<circle cx="154" cy="506" r="21" fill="url(#a61f3ca)" opacity="0.44"/>
+<ellipse cx="154" cy="506" rx="3" ry="3" stroke="#61f3ca" stroke-width="1" stroke-opacity="1" fill="#f3f7ff" transform="rotate(0 154 506)"/>
+<text x="154" y="653" text-anchor="middle" font-size="32" font-weight="700" fill="#61f3ca">资产库</text>
+<text x="154" y="698" text-anchor="middle" font-size="25" font-weight="500" fill="#bbcae5">留给下一次项目</text>
+</svg>

@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">独立审查如何决定下一步</title><desc id="desc">审查后分为通过、有条件通过、不通过三类。S1 的证据只用于分级。</desc>
+<defs>
+<linearGradient id="br" gradientUnits="userSpaceOnUse" x1="80" x2="1120"><stop stop-color="#62e5ff"/><stop offset=".53" stop-color="#789bff"/><stop offset="1" stop-color="#b39aff"/></linearGradient>
+<linearGradient id="en" x1="0" x2=".7" y1="0" y2="1"><stop stop-color="#16345b"/><stop offset="1" stop-color="#0b122a"/></linearGradient>
+<linearGradient id="bl" x1="0" x2=".7" y1="0" y2="1"><stop stop-color="#221e4b"/><stop offset="1" stop-color="#0d1229"/></linearGradient>
+<radialGradient id="a62e5ff"><stop stop-color="#62e5ff"/><stop offset=".43" stop-color="#62e5ff" stop-opacity=".23"/><stop offset="1" stop-color="#62e5ff" stop-opacity="0"/></radialGradient>
+<radialGradient id="ab39aff"><stop stop-color="#b39aff"/><stop offset=".43" stop-color="#b39aff" stop-opacity=".23"/><stop offset="1" stop-color="#b39aff" stop-opacity="0"/></radialGradient>
+<radialGradient id="a61f3ca"><stop stop-color="#61f3ca"/><stop offset=".43" stop-color="#61f3ca" stop-opacity=".23"/><stop offset="1" stop-color="#61f3ca" stop-opacity="0"/></radialGradient>
+<radialGradient id="affc783"><stop stop-color="#ffc783"/><stop offset=".43" stop-color="#ffc783" stop-opacity=".23"/><stop offset="1" stop-color="#ffc783" stop-opacity="0"/></radialGradient>
+<pattern width="24" height="24" patternUnits="userSpaceOnUse" id="grid"><circle cx="12" cy="12" r="1" fill="#748ec8" opacity=".17"/></pattern>
+</defs>
+<rect width="1200" height="820" rx="24" fill="#070b19"/>
+<rect x="1" y="1" width="1198" height="818" rx="23" fill="url(#grid)" stroke="#253453" stroke-width="2"/>
+<circle cx="310" cy="344.4" r="306" fill="url(#a62e5ff)" opacity="0.052"/>
+<circle cx="875" cy="492" r="318" fill="url(#ab39aff)" opacity="0.084"/>
+<text x="58" y="77" text-anchor="start" font-size="40" font-weight="700" fill="#f3f7ff">独立审查如何决定下一步</text>
+<text x="60" y="124" text-anchor="start" font-size="25" font-weight="500" fill="#bbcae5">先与用户确认指标、阈值和数据来源，再由独立审查官核查记录与产物。</text>
+<text x="1140" y="66" text-anchor="end" font-size="20" font-weight="600" fill="#62e5ff" font-family="SFMono-Regular,Menlo,Consolas,monospace" letter-spacing="1.8">G / 04</text>
+<text x="1140" y="102" text-anchor="end" font-size="17" font-weight="600" fill="#849bbb" font-family="SFMono-Regular,Menlo,Consolas,monospace" letter-spacing="1.8">REVIEW GATE</text>
+<path d="M60 160H1140" fill="none" stroke="#385076" stroke-opacity="0.85" stroke-width="1.4"/>
+<path d="M60 160H122" fill="none" stroke="#62e5ff" stroke-opacity="1" stroke-width="3"/>
+<path d="M1102 164l5-8" fill="none" stroke="#849bbb" stroke-opacity="0.65" stroke-width="1.3"/>
+<path d="M1111 164l5-8" fill="none" stroke="#849bbb" stroke-opacity="0.65" stroke-width="1.3"/>
+<path d="M1120 164l5-8" fill="none" stroke="#849bbb" stroke-opacity="0.65" stroke-width="1.3"/>
+<path d="M1129 164l5-8" fill="none" stroke="#849bbb" stroke-opacity="0.65" stroke-width="1.3"/>
+<path d="M1138 164l5-8" fill="none" stroke="#849bbb" stroke-opacity="0.65" stroke-width="1.3"/>
+<path d="M142 265H1060" fill="none" stroke="url(#br)" stroke-opacity="0.042" stroke-width="12.2"/>
+<path d="M142 265H1060" fill="none" stroke="url(#br)" stroke-opacity="0.08" stroke-width="6.2"/>
+<path d="M142 265H1060" fill="none" stroke="url(#br)" stroke-opacity="0.88" stroke-width="2.2"/>
+<circle cx="141" cy="265" r="124.80000000000001" fill="url(#a62e5ff)" opacity="0.26"/>
+<ellipse cx="141" cy="265" rx="54" ry="54" stroke="#62e5ff" stroke-width="1.2" stroke-opacity="0.22" fill="none" transform="rotate(0 141 265)"/>
+<ellipse cx="141" cy="265" rx="48" ry="48" stroke="#62e5ff" stroke-width="1.8" stroke-opacity="0.86" fill="url(#en)" transform="rotate(0 141 265)"/>
+<path d="M98.75999999999999 233.32a52.800000000000004 52.800000000000004 0 0 1 42.24 -21.12" fill="none" stroke="#62e5ff" stroke-opacity="1" stroke-width="2.7"/>
+<circle cx="141" cy="212.2" r="19.599999999999998" fill="url(#a62e5ff)" opacity="0.44"/>
+<ellipse cx="141" cy="212.2" rx="2.8" ry="2.8" stroke="#62e5ff" stroke-width="1" stroke-opacity="1" fill="#f3f7ff" transform="rotate(0 141 212.2)"/>
+<g transform="translate(141 265) scale(1.0434782608695652)">
+<path d="M-19 8L11-22L22-11L-8 19L-22 22ZM4-15L15-4M-19 8L-8 19" fill="none" stroke="#62e5ff" stroke-opacity="1" stroke-width="3.2"/>
+</g>
+<text x="141" y="366" text-anchor="middle" font-size="29" font-weight="700" fill="#f3f7ff">事前登记</text>
+<path d="M-14-6L1 0L-14 6L-10 0Z" transform="translate(303 265) rotate(0) scale(1)" fill="#62e5ff"/>
+<circle cx="447" cy="265" r="124.80000000000001" fill="url(#a62e5ff)" opacity="0.26"/>
+<ellipse cx="447" cy="265" rx="54" ry="54" stroke="#62e5ff" stroke-width="1.2" stroke-opacity="0.22" fill="none" transform="rotate(0 447 265)"/>
+<ellipse cx="447" cy="265" rx="48" ry="48" stroke="#62e5ff" stroke-width="1.8" stroke-opacity="0.86" fill="url(#en)" transform="rotate(0 447 265)"/>
+<path d="M404.76 233.32a52.800000000000004 52.800000000000004 0 0 1 42.24 -21.12" fill="none" stroke="#62e5ff" stroke-opacity="1" stroke-width="2.7"/>
+<circle cx="447" cy="212.2" r="19.599999999999998" fill="url(#a62e5ff)" opacity="0.44"/>
+<ellipse cx="447" cy="212.2" rx="2.8" ry="2.8" stroke="#62e5ff" stroke-width="1" stroke-opacity="1" fill="#f3f7ff" transform="rotate(0 447 212.2)"/>
+<g transform="translate(447 265) scale(1.0434782608695652)">
+<path d="M0-25L23-12V12L0 25L-23 12V-12ZM-23-12L0 1L23-12M0 1V25M-12-18L11-5V4" fill="none" stroke="#62e5ff" stroke-opacity="1" stroke-width="3.2"/>
+</g>
+<text x="447" y="366" text-anchor="middle" font-size="29" font-weight="700" fill="#f3f7ff">执行与实测</text>
+<path d="M-14-6L1 0L-14 6L-10 0Z" transform="translate(609 265) rotate(0) scale(1)" fill="#62e5ff"/>
+<circle cx="753" cy="265" r="124.80000000000001" fill="url(#ab39aff)" opacity="0.26"/>
+<ellipse cx="753" cy="265" rx="54" ry="54" stroke="#b39aff" stroke-width="1.2" stroke-opacity="0.22" fill="none" transform="rotate(0 753 265)"/>
+<ellipse cx="753" cy="265" rx="48" ry="48" stroke="#b39aff" stroke-width="1.8" stroke-opacity="0.86" fill="url(#bl)" transform="rotate(0 753 265)"/>
+<path d="M710.76 233.32a52.800000000000004 52.800000000000004 0 0 1 42.24 -21.12" fill="none" stroke="#b39aff" stroke-opacity="1" stroke-width="2.7"/>
+<circle cx="753" cy="212.2" r="19.599999999999998" fill="url(#ab39aff)" opacity="0.44"/>
+<ellipse cx="753" cy="212.2" rx="2.8" ry="2.8" stroke="#b39aff" stroke-width="1" stroke-opacity="1" fill="#f3f7ff" transform="rotate(0 753 212.2)"/>
+<g transform="translate(753 265) scale(1.0434782608695652)">
+<path d="M-22-5a17 17 0 1 0 34 0a17 17 0 1 0-34 0M8 8L22 22M-12-5H2M-5-12V2" fill="none" stroke="#b39aff" stroke-opacity="1" stroke-width="3.2"/>
+</g>
+<text x="753" y="366" text-anchor="middle" font-size="29" font-weight="700" fill="#f3f7ff">核查关键结论</text>
+<path d="M-14-6L1 0L-14 6L-10 0Z" transform="translate(915 265) rotate(0) scale(1)" fill="#b39aff"/>
+<circle cx="1059" cy="265" r="124.80000000000001" fill="url(#ab39aff)" opacity="0.26"/>
+<ellipse cx="1059" cy="265" rx="54" ry="54" stroke="#b39aff" stroke-width="1.2" stroke-opacity="0.22" fill="none" transform="rotate(0 1059 265)"/>
+<ellipse cx="1059" cy="265" rx="48" ry="48" stroke="#b39aff" stroke-width="1.8" stroke-opacity="0.86" fill="url(#bl)" transform="rotate(0 1059 265)"/>
+<path d="M1016.76 233.32a52.800000000000004 52.800000000000004 0 0 1 42.24 -21.12" fill="none" stroke="#b39aff" stroke-opacity="1" stroke-width="2.7"/>
+<circle cx="1059" cy="212.2" r="19.599999999999998" fill="url(#ab39aff)" opacity="0.44"/>
+<ellipse cx="1059" cy="212.2" rx="2.8" ry="2.8" stroke="#b39aff" stroke-width="1" stroke-opacity="1" fill="#f3f7ff" transform="rotate(0 1059 212.2)"/>
+<g transform="translate(1059 265) scale(1.0434782608695652)">
+<path d="M0-25L22-17V-3Q22 15 0 26Q-22 15-22-3V-17ZM-10 0L-3 7L10-7" fill="none" stroke="#b39aff" stroke-opacity="1" stroke-width="3.2"/>
+</g>
+<text x="1059" y="366" text-anchor="middle" font-size="29" font-weight="700" fill="#f3f7ff">独立审查</text>
+<path d="M1059 389V408Q1059 430 1037 430H249Q220 430 220 459V480" fill="none" stroke="url(#br)" stroke-opacity="0.042" stroke-width="12.2"/>
+<path d="M1059 389V408Q1059 430 1037 430H249Q220 430 220 459V480" fill="none" stroke="url(#br)" stroke-opacity="0.08" stroke-width="6.2"/>
+<path d="M1059 389V408Q1059 430 1037 430H249Q220 430 220 459V480" fill="none" stroke="url(#br)" stroke-opacity="0.88" stroke-width="2.2"/>
+<path d="M600 430V480" fill="none" stroke="#ffc783" stroke-opacity="0.042" stroke-width="12.2"/>
+<path d="M600 430V480" fill="none" stroke="#ffc783" stroke-opacity="0.08" stroke-width="6.2"/>
+<path d="M600 430V480" fill="none" stroke="#ffc783" stroke-opacity="0.88" stroke-width="2.2"/>
+<path d="M980 430V480" fill="none" stroke="#b39aff" stroke-opacity="0.042" stroke-width="12.2"/>
+<path d="M980 430V480" fill="none" stroke="#b39aff" stroke-opacity="0.08" stroke-width="6.2"/>
+<path d="M980 430V480" fill="none" stroke="#b39aff" stroke-opacity="0.88" stroke-width="2.2"/>
+<circle cx="220" cy="430" r="28" fill="url(#a61f3ca)" opacity="0.44"/>
+<ellipse cx="220" cy="430" rx="4" ry="4" stroke="#61f3ca" stroke-width="1" stroke-opacity="1" fill="#f3f7ff" transform="rotate(0 220 430)"/>
+<circle cx="220" cy="510" r="88.4" fill="url(#a61f3ca)" opacity="0.26"/>
+<ellipse cx="220" cy="510" rx="40" ry="40" stroke="#61f3ca" stroke-width="1.2" stroke-opacity="0.22" fill="none" transform="rotate(0 220 510)"/>
+<ellipse cx="220" cy="510" rx="34" ry="34" stroke="#61f3ca" stroke-width="1.8" stroke-opacity="0.86" fill="url(#en)" transform="rotate(0 220 510)"/>
+<path d="M190.07999999999998 487.56a37.400000000000006 37.400000000000006 0 0 1 29.92 -14.96" fill="none" stroke="#61f3ca" stroke-opacity="1" stroke-width="2.7"/>
+<circle cx="220" cy="472.6" r="19.599999999999998" fill="url(#a61f3ca)" opacity="0.44"/>
+<ellipse cx="220" cy="472.6" rx="2.8" ry="2.8" stroke="#61f3ca" stroke-width="1" stroke-opacity="1" fill="#f3f7ff" transform="rotate(0 220 472.6)"/>
+<g transform="translate(220 510) scale(0.7391304347826086)">
+<path d="M-18 0L-6 12L18-13" fill="none" stroke="#61f3ca" stroke-opacity="1" stroke-width="3.2"/>
+</g>
+<text x="220" y="600" text-anchor="middle" font-size="32" font-weight="700" fill="#61f3ca">通过</text>
+<text x="220" y="650" text-anchor="middle" font-size="25" font-weight="500" fill="#bbcae5">四节齐全且达到阈值</text>
+<text x="220" y="690" text-anchor="middle" font-size="25" font-weight="500" fill="#bbcae5">记录候选资产后继续</text>
+<circle cx="600" cy="430" r="28" fill="url(#affc783)" opacity="0.44"/>
+<ellipse cx="600" cy="430" rx="4" ry="4" stroke="#ffc783" stroke-width="1" stroke-opacity="1" fill="#f3f7ff" transform="rotate(0 600 430)"/>
+<circle cx="600" cy="510" r="88.4" fill="url(#affc783)" opacity="0.26"/>
+<ellipse cx="600" cy="510" rx="40" ry="40" stroke="#ffc783" stroke-width="1.2" stroke-opacity="0.22" fill="none" transform="rotate(0 600 510)"/>
+<ellipse cx="600" cy="510" rx="34" ry="34" stroke="#ffc783" stroke-width="1.8" stroke-opacity="0.86" fill="url(#en)" transform="rotate(0 600 510)"/>
+<path d="M570.08 487.56a37.400000000000006 37.400000000000006 0 0 1 29.92 -14.96" fill="none" stroke="#ffc783" stroke-opacity="1" stroke-width="2.7"/>
+<circle cx="600" cy="472.6" r="19.599999999999998" fill="url(#affc783)" opacity="0.44"/>
+<ellipse cx="600" cy="472.6" rx="2.8" ry="2.8" stroke="#ffc783" stroke-width="1" stroke-opacity="1" fill="#f3f7ff" transform="rotate(0 600 472.6)"/>
+<g transform="translate(600 510) scale(0.7391304347826086)">
+<path d="M-8-14V14M8-14V14" fill="none" stroke="#ffc783" stroke-opacity="1" stroke-width="3.2"/>
+</g>
+<text x="600" y="600" text-anchor="middle" font-size="32" font-weight="700" fill="#ffc783">有条件通过</text>
+<text x="600" y="650" text-anchor="middle" font-size="25" font-weight="500" fill="#bbcae5">列出未验证项与风险</text>
+<text x="600" y="690" text-anchor="middle" font-size="25" font-weight="500" fill="#bbcae5">用户同意后继续</text>
+<circle cx="980" cy="430" r="28" fill="url(#ab39aff)" opacity="0.44"/>
+<ellipse cx="980" cy="430" rx="4" ry="4" stroke="#b39aff" stroke-width="1" stroke-opacity="1" fill="#f3f7ff" transform="rotate(0 980 430)"/>
+<circle cx="980" cy="510" r="88.4" fill="url(#ab39aff)" opacity="0.26"/>
+<ellipse cx="980" cy="510" rx="40" ry="40" stroke="#b39aff" stroke-width="1.2" stroke-opacity="0.22" fill="none" transform="rotate(0 980 510)"/>
+<ellipse cx="980" cy="510" rx="34" ry="34" stroke="#b39aff" stroke-width="1.8" stroke-opacity="0.86" fill="url(#bl)" transform="rotate(0 980 510)"/>
+<path d="M950.08 487.56a37.400000000000006 37.400000000000006 0 0 1 29.92 -14.96" fill="none" stroke="#b39aff" stroke-opacity="1" stroke-width="2.7"/>
+<circle cx="980" cy="472.6" r="19.599999999999998" fill="url(#ab39aff)" opacity="0.44"/>
+<ellipse cx="980" cy="472.6" rx="2.8" ry="2.8" stroke="#b39aff" stroke-width="1" stroke-opacity="1" fill="#f3f7ff" transform="rotate(0 980 472.6)"/>
+<g transform="translate(980 510) scale(0.7391304347826086)">
+<path d="M-19-5A20 20 0 1 1-16 13M-19-19V-5L-5-5" fill="none" stroke="#b39aff" stroke-opacity="1" stroke-width="3.2"/>
+</g>
+<text x="980" y="600" text-anchor="middle" font-size="32" font-weight="700" fill="#b39aff">不通过</text>
+<text x="980" y="650" text-anchor="middle" font-size="25" font-weight="500" fill="#bbcae5">补齐问题后重新送审</text>
+<text x="980" y="690" text-anchor="middle" font-size="25" font-weight="500" fill="#bbcae5">连续两轮未过，交用户决定</text>
+<path d="M60 729H1140" fill="none" stroke="#385076" stroke-opacity="1" stroke-width="1.5"/>
+<text x="75" y="781" text-anchor="start" font-size="24" font-weight="600" fill="#62e5ff" font-family="SFMono-Regular,Menlo,Consolas,monospace" letter-spacing="1.8">S1</text>
+<text x="135" y="781" text-anchor="start" font-size="25" font-weight="500" fill="#f3f7ff">逐个检查点子是否经过查证并如实分级。证据不足的点子仍保留在候选池中。</text>
+</svg>
